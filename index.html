@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mano Firme – Reforma Digital con IA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #222;
+    }
+    header {
+      background: linear-gradient(135deg, #004aad, #00b7ff);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 2rem;
+    }
+    header p {
+      margin: 0;
+      font-size: 1.05rem;
+    }
+    .container {
+      max-width: 960px;
+      margin: 20px auto;
+      padding: 0 20px 60px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.3rem;
+      color: #004aad;
+    }
+    .tag {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      background: #e5f1ff;
+      color: #004aad;
+      margin-bottom: 10px;
+    }
+    ul {
+      padding-left: 18px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px 10px 30px;
+      font-size: 0.85rem;
+      color: #555;
+    }
+    /* Bot flotante del chatbot */
+    #chatbot-button {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #004aad;
+      color: #fff;
+      border: none;
+      border-radius: 50px;
+      padding: 12px 20px;
+      font-size: 0.95rem;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+    #chatbot-window {
+      position: fixed;
+      bottom: 80px;
+      right: 20px;
+      width: 340px;
+      max-height: 420px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    #chatbot-header {
+      background: #004aad;
+      color: #fff;
+      padding: 12px;
+      font-size: 0.95rem;
+    }
+    #chatbot-messages {
+      flex: 1;
+      padding: 10px;
+      font-size: 0.9rem;
+      overflow-y: auto;
+    }
+    .msg {
+      margin-bottom: 8px;
+    }
+    .msg.bot {
+      color: #004aad;
+    }
+    .msg.user {
+      text-align: right;
+      color: #222;
+    }
+    #chatbot-input-area {
+      display: flex;
+      border-top: 1px solid #ddd;
+    }
+    #chatbot-input {
+      flex: 1;
+      border: none;
+      padding: 8px;
+      font-size: 0.9rem;
+    }
+    #chatbot-send {
+      border: none;
+      background: #004aad;
+      color: #fff;
+      padding: 0 14px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    #link-area {
+      padding: 8px 10px;
+      border-top: 1px solid #eee;
+      font-size: 0.8rem;
+      background: #f9fafb;
+    }
+    #conversation-link {
+      width: 100%;
+      font-size: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Reforma Digital de Ferretería Mano Firme</h1>
+    <p>Una ferretería tradicional que incorpora inteligencia artificial para atenderte mejor.</p>
+  </header>
+
+  <div class="container">
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Situación actual</span>
+        <h2>Cómo trabaja hoy Mano Firme</h2>
+        <ul>
+          <li>Ferretería de barrio con atención cercana y experiencia técnica.</li>
+          <li>Muchas consultas repetidas sobre stock, precios y horarios.</li>
+          <li>Gestión manual de ventas y poca visibilidad de datos por temporada.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <span class="tag">IA en Mano Firme</span>
+        <h2>Nueva forma de trabajar con IA</h2>
+        <ul>
+          <li>Chatbot que responde dudas frecuentes sobre productos, horarios y precios aproximados.</li>
+          <li>Herramientas de IA para crear anuncios, imágenes y textos para redes sociales en segundos.</li>
+          <li>Análisis de datos para saber qué productos se venden más y cuándo reforzar stock.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <span class="tag">Beneficios</span>
+        <h2>Ventajas para nuestros clientes</h2>
+        <ul>
+          <li>Respuestas más rápidas y disponibles incluso fuera del horario de tienda.</li>
+          <li>Ofertas y comunicaciones más claras y adaptadas a lo que necesitas.</li>
+          <li>Mejor organización interna para que siempre encuentres el material adecuado.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag">Asistente Mano Firme</span>
+      <h2>Habla con nuestro chatbot de ferretería</h2>
+      <p>Usa el chatbot (botón azul abajo a la derecha) para:</p>
+      <ul>
+        <li>Preguntar por la disponibilidad de tornillos, herramientas, pinturas u otros productos.</li>
+        <li>Consultar el horario de hoy o saber si abrimos en festivos.</li>
+        <li>Pedir una orientación rápida sobre qué tipo de producto puede encajar con tu proyecto.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Bot y ventana de chatbot (simulado en front) -->
+  <button id="chatbot-button">Asistente Mano Firme</button>
+
+  <div id="chatbot-window">
+    <div id="chatbot-header">Chat Mano Firme – IA</div>
+    <div id="chatbot-messages"></div>
+    <div id="link-area">
+      Enlace de conversación (cópialo para tu informe):<br />
+      <input id="conversation-link" readonly value="" />
+    </div>
+    <div id="chatbot-input-area">
+      <input id="chatbot-input" type="text" placeholder="Escribe tu pregunta sobre la ferretería..." />
+      <button id="chatbot-send">Enviar</button>
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById('chatbot-button');
+    const win = document.getElementById('chatbot-window');
+    const messages = document.getElementById('chatbot-messages');
+    const input = document.getElementById('chatbot-input');
+    const send = document.getElementById('chatbot-send');
+    const linkBox = document.getElementById('conversation-link');
+
+    let history = [];
+
+    function addMessage(text, from) {
+      const div = document.createElement('div');
+      div.className = 'msg ' + from;
+      div.textContent = text;
+      messages.appendChild(div);
+      messages.scrollTop = messages.scrollHeight;
+      history.push(from.toUpperCase() + ': ' + text);
+      const encoded = encodeURIComponent(history.join(' | '));
+      linkBox.value = 'https://example.com/chat?c=' + encoded;
+    }
+
+    function botReply(userText) {
+      const text = userText.toLower
